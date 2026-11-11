@@ -1,0 +1,17 @@
+langchain 
+langchain-core
+langchain-community
+langchain-openai
+langchain-google-genai
+langchain-groq
+langgraph
+python-dotenv
+faiss-cpu # light weight local vector databases for RAG applications.
+tiktoken # OpenAI's ultra-fast Byte Pair Encoding - helps to manage your context window limits and control API costs.
+fastapi
+uvicorn
+requests
+
+
+
+# faiss-cpu -> Facebook AI Similiarity Search (CPU Version)
