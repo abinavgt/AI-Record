@@ -11,7 +11,7 @@ tiktoken # OpenAI's ultra-fast Byte Pair Encoding - helps to manage your context
 fastapi
 uvicorn
 requests
-
+langchain_huggingface
 
 
 # faiss-cpu -> Facebook AI Similiarity Search (CPU Version)
